@@ -1,0 +1,4 @@
+./marketing/documens/marketingreport.pdf
+./marketing/archives/marketingreport.pdf
+./engineering/documens/engineeringreport.pdf
+./engineering/archives/engineeringreport.pdf
